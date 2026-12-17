@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1. A unified cognitive architecture",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2. How knowledge is represented",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3. From available knowledge to performance",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4. What experience changes",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5. Seeing a display through an attentional interface",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6. Coordinating perception, decisions, and movements",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7. Predicting performance on list-memory tasks",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8. Learning which strategy to choose",
+    "file": "docs/08.md"
+  },
+  {
+    "title": "9. Arithmetic as a competition between strategies",
+    "file": "docs/09.md"
+  },
+  {
+    "title": "10. Reusing old solutions through analogy",
+    "file": "docs/10.md"
+  },
+  {
+    "title": "11. Modeling the cycle of scientific discovery",
+    "file": "docs/11.md"
+  },
+  {
+    "title": "12. Evaluating a reusable architecture",
+    "file": "docs/12.md"
+  },
+  {
+    "title": "Sources and scope",
+    "file": "docs/references.md"
+  }
+]

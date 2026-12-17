@@ -1,0 +1,16 @@
+# Chapter index
+
+- [Start here](docs/start.md)
+- [1. A unified cognitive architecture](docs/01.md)
+- [2. How knowledge is represented](docs/02.md)
+- [3. From available knowledge to performance](docs/03.md)
+- [4. What experience changes](docs/04.md)
+- [5. Seeing a display through an attentional interface](docs/05.md)
+- [6. Coordinating perception, decisions, and movements](docs/06.md)
+- [7. Predicting performance on list-memory tasks](docs/07.md)
+- [8. Learning which strategy to choose](docs/08.md)
+- [9. Arithmetic as a competition between strategies](docs/09.md)
+- [10. Reusing old solutions through analogy](docs/10.md)
+- [11. Modeling the cycle of scientific discovery](docs/11.md)
+- [12. Evaluating a reusable architecture](docs/12.md)
+- [Sources and scope](docs/references.md)
